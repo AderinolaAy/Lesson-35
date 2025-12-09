@@ -1,0 +1,9 @@
+img {
+    max-width: 100%;
+    height: auto   
+}
+
+img:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
